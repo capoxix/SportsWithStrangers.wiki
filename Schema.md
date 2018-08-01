@@ -20,7 +20,6 @@
 | user_id     | integer     |   not null, unique, foreign key [with profile_id]|
 | user_catchphrase | string      |    not null |
 | user_description | string      |    not null |
-| user_description | string      |    not null |
 | created_at| datetime   |    not null|
 | updated_at | datetime     |    not null|
 
