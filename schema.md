@@ -13,7 +13,7 @@
 | created_at| datetime   |    not null|
 | updated_at | datetime     |    not null|
 
-### profile
+## profile
 
 | column name      | data type          | details |
 | ------------- |:-------------:| -----:|
@@ -25,9 +25,7 @@
 | created_at| datetime   |    not null|
 | updated_at | datetime     |    not null|
 
-
-
-### events
+## events
 
 | column name       | data type        | details  |
 | ------------- |:-------------:| -----:|
@@ -43,19 +41,7 @@
 | created_at| datetime   |    not null|
 | updated_at | datetime     |    not null|
 
-
-### joined_events
-
-| column name       | data type        | details  |
-| ------------- |:-------------:| -----:|
-| id    | integer | not null, primary key, indexed |
-| user_id   | integer      |   not null, foreign key |
-| event_id | integer      |    not null, foreign key |
-| created_at| datetime   |    not null|
-| updated_at | datetime     |    not null|
-
-### hosted_events
-
+## joined_events
 
 | column name       | data type        | details  |
 | ------------- |:-------------:| -----:|
@@ -65,16 +51,24 @@
 | created_at| datetime   |    not null|
 | updated_at | datetime     |    not null|
 
+## hosted_events
 
-### categories
+| column name       | data type        | details  |
+| ------------- |:-------------:| -----:|
+| id    | integer | not null, primary key, indexed |
+| user_id   | integer      |   not null, foreign key |
+| event_id | integer      |    not null, foreign key |
+| created_at| datetime   |    not null|
+| updated_at | datetime     |    not null|
+
+## categories
 
 | column name       | data type        | details  |
 | ------------- |:-------------:| -----:|
 | id    | integer | not null, primary key, indexed |
 | name  | integer      |   not null, foreign key |
 
-
-### event_category
+## event_category
 
 | column name       | data type        | details  |
 | ------------- |:-------------:| -----:|
