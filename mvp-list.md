@@ -33,4 +33,3 @@ ExerciseWithStrangers, a TeaWithStrangers clone, is a website whose purpose is t
 
 
 Bonus: Google Map API showing events based on location
-Bonus: Suggestions based on event details and user profiles
