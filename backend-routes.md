@@ -1,12 +1,13 @@
 # Backend Routes
 
 ## HTML
- * GET / StaticPagesController#root
+ * GET /  - StaticPagesController#root
 
 ## API Endpoints
 
 ### users
   * GET /api/users/:id - returns the user profile
+  * PATCH /api/users/:id - edit user profile
   * POST /api/users - sign up
 
 ### session
