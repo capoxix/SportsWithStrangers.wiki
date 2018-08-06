@@ -188,6 +188,28 @@
         event_id: 4
       }
     }
+    cities: {
+      1: {
+        id: 1,
+        name: 'Los Angeles'
+      },
+      2: {
+        id : 2,
+        name: 'San Francisco'
+      },
+      3: {
+        id: 3,
+        name: 'Oakland'
+      },
+      4: {
+        id: 4,
+        name: 'London'
+      },
+      5: {
+        id: 5,
+        name: 'Madrid'
+      }
+    }
   },
   ui: {
     loading: true/false,
