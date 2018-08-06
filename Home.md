@@ -1,5 +1,5 @@
 Welcome to the SportsWithStrangers wiki!
-* [Live Demo]
+* [Live Demo](live-demo)
 * [MVP list](mvp-list)
 * [Schema](schema)
 * [Sample State](sample-state)
