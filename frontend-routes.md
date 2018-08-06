@@ -23,11 +23,13 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /users/dashboard
   * JoinedEventsComponent
+    * EventComponent
   * HostedEventsComponent
+    * EventComponent
 
 * /events
   * EventIndex
-    * EventIndexItem
+    * EventComponent
 
 * /events/new
   * EventCreateForm
