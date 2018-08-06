@@ -66,7 +66,7 @@
 | column name       | data type        | details  |
 | ------------- |:-------------:| -----:|
 | id    | integer | not null, primary key, indexed |
-| name  | integer      |   not null, foreign key |
+| name  | string      |   not null|
 
 ## event_category
 
@@ -75,3 +75,10 @@
 | id    | integer | not null, primary key, indexed |
 | category_id | integer      |   not null, foreign key |
 | event_id | integer      |   not null, foreign key |
+
+
+## cities
+| column name       | data type        | details  |
+| ------------- |:-------------:| -----:|
+| id    | integer | not null, primary key, indexed |
+| name  | string     |   not null|
