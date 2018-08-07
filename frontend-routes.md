@@ -1,38 +1,43 @@
 # Frontend Routes
 
 Our components are organized as follows:
-* Root
-  * App
-    * NavBar
+* `Root`
+  * `App`
+    * `NavBar` - events, hosting, dashboard, sign in & sign up / signout
     * (main component)
-    * Footer
+    * `Footer` - about, terms of service, privacy policy, etc...
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
-  * Splash
+* `/`
+  * `Splash`
 
-* /login
-  * SessionForm
+* `/login`
+  * `SessionForm` - login form
 
-* /signup
-  * SignupForm
+* `/signup`
+  * `UserForm` - users signup form page
 
-* /users/edit
-  * EditProfileComponent
+* `/users/:userId`
+    * `UserProfileComponent` - users profile page
 
-* /users/dashboard
-  * JoinedEventsComponent
-    * EventComponent
-  * HostedEventsComponent
-    * EventComponent
+* `/users/:userId/edit`
+  * `UserForm` - users edit profile form page
 
-* /events
-  * EventIndex
-    * EventComponent
+* `/users/dashboard` - dashboard page to show user's joined and hosted events
+  * `JoinedEventsIndexComponent` - joined events component
+    * `EventComponent`
+  * `HostedEventsIndexComponent` - hosted events component
+    * `EventComponent`
 
-* /events/new
-  * EventCreateForm
+* `/events`
+  * `EventIndexComponent` - all events index
+    * `EventComponent`
 
-* /events/:event_id/edit
-  * EventEditForm
+* `/events/new` - event create form
+  * `EventForm`
+
+* `/events/:event_id/edit` -  event edit form
+  * `EventForm`
+
+Note: `UserForm` form used to create and update user. `EventComponent` is the component which includes events information. `EventForm` from used to update and create event.
