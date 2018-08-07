@@ -22,7 +22,6 @@
   * `PATCH /api/events/:id` - edit an event
 
 ### `join_events`
-  * `GET /api/users/:user_id/join_events` - returns joined events
   * `POST /api/events/:event_id/join_events` - join an event
   * `DELETE /api/events/:event_id/join_events` - unjoin an event
 
