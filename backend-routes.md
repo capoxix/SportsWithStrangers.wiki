@@ -24,4 +24,4 @@
   * `DELETE /api/events/:event_id/join_events` - unjoin an event
 
 
-Note: host_events does not include a `POST` because when a user creates an event `POST /api/events`, we will also add to host_events the associated user and event id. 
+Note: host_events does not include a `POST` because when a user creates an event `POST /api/events`, we will also add to host_events the associated user and event id.
