@@ -21,16 +21,16 @@
 
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
-| id    | integer | not null, primary key, indexed |
-| user_id   | integer      |   not null, foreign key, indexed |
-| date_time | datetime      |    not null |
-| address  | string     |   not null |
-| city| string     |    not null |
-| country  | string     |   not null|
-| description| string      |    not null |
-| num_of_members| integer      |    not null |
-| created_at| datetime   |    not null|
-| updated_at | datetime     |    not null|
+| `id`    | integer | not null, primary key, indexed |
+| `user_id`   | integer      |   not null, foreign key, indexed |
+| `date_time` | datetime      |    not null |
+| `address`  | string     |   not null |
+| `city`| string     |    not null |
+| `country`  | string     |   not null|
+| `description`| string      |    not null |
+| `num_of_members`| integer      |    not null |
+| `created_at`| datetime   |    not null|
+| `updated_at` | datetime     |    not null|
 * index on id
 * index on user_id
 * user_id references users
@@ -39,11 +39,11 @@
 
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
-| id    | integer | not null, primary key, indexed |
-| user_id   | integer      |   not null, foreign key |
-| event_id | integer      |    not null, foreign key |
-| created_at| datetime   |    not null|
-| updated_at | datetime     |    not null|
+| `id `   | integer | not null, primary key, indexed |
+| `user_id`   | integer      |   not null, foreign key |
+| `event_id` | integer      |    not null, foreign key |
+| `created_at`| datetime   |    not null|
+| `updated_at` | datetime     |    not null|
 * index on id
 * user_id references users
 * event_id references events
@@ -52,11 +52,11 @@
 
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
-| id    | integer | not null, primary key, indexed |
-| user_id   | integer      |   not null, foreign key |
-| event_id | integer      |    not null, foreign key |
-| created_at| datetime   |    not null|
-| updated_at | datetime     |    not null|
+| `id`    | integer | not null, primary key, indexed |
+| `user_id`   | integer      |   not null, foreign key |
+|` event_id `| integer      |    not null, foreign key |
+| `created_at`| datetime   |    not null|
+| `updated_at` | datetime     |    not null|
 * index on id
 * user_id references users
 * event_id references events
@@ -65,17 +65,17 @@
 
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
-| id    | integer | not null, primary key, indexed |
-| name  | string      |   not null|
+| `id`    | integer | not null, primary key, indexed |
+| `name`  | string      |   not null|
 * index on id
 
 ## `event_category`
 
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
-| id    | integer | not null, primary key, indexed |
-| category_id | integer      |   not null, foreign key |
-| event_id | integer      |   not null, foreign key |
+| `id`    | integer | not null, primary key, indexed |
+| `category_id` | integer      |   not null, foreign key |
+| `event_id` | integer      |   not null, foreign key |
 * category_id references categories
 * event_id references events
 
@@ -83,5 +83,5 @@
 ## `cities`
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
-| id    | integer | not null, primary key, indexed |
-| name  | string     |   not null|
+| `id`    | integer | not null, primary key, indexed |
+| `name`  | string     |   not null|
