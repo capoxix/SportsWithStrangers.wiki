@@ -6,7 +6,6 @@ ExerciseWithStrangers, a TeaWithStrangers clone, is a website whose purpose is t
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in (create events & join events)
-  * Users can edit profile
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
