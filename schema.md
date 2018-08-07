@@ -9,8 +9,8 @@
 | `email` | string     |    not null, indexed, unique|
 | `password_digest` | string   |    not null|
 | `session_token` | string     |    not null, indexed, unique|
-| `user_catchphrase` | string      |     |
-| `user_description` | string      |     |
+| `user_catchphrase` | text      |     |
+| `user_description` | text      |     |
 | `created_at`| datetime   |    not null|
 | `updated_at` | datetime     |    not null|
 * index on name
