@@ -6,8 +6,6 @@
 ## API Endpoints
 
 ### `users`
-  * `GET /api/users/:id` - returns the user profile
-  * `PATCH /api/users/:id` - edit user profile (modify user_description, user_catchphrase and password)
   * `POST /api/users` - sign up
 
 ### `session`
