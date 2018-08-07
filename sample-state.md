@@ -65,60 +65,6 @@
         numOfMembers: 10
       }
     },
-    joined_events: {
-      1: {
-        id: 1,
-        userId: 1
-        eventId: 1
-      },
-      2: {
-        id: 2,
-        userId: 1
-        eventId: 2
-      },
-      3: {
-        id: 3,
-        userId: 2
-        eventId: 1
-      },
-      4: {
-        id: 4,
-        userId: 2
-        eventId: 3
-      },
-      5: {
-        id: 5,
-        userId: 3
-        eventId: 3
-      }
-    },
-    hosted_events: {
-      1: {
-        id: 1,
-        userId: 1
-        eventId: 1
-      },
-      2: {
-        id: 2,
-        userId: 2
-        eventId: 2
-      },
-      3: {
-        id: 3,
-        userId: 3
-        eventId: 3
-      },
-      4: {
-        id: 4,
-        userId: 4
-        eventId: 4
-      },
-      5: {
-        id: 5,
-        userId: 5
-        eventId: 5
-      }
-    },
     categories : {
       1: {
         id: 1,
