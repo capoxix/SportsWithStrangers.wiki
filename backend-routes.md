@@ -25,7 +25,5 @@
   * `POST /api/events/:event_id/join_events` - join an event
   * `DELETE /api/events/:event_id/join_events` - unjoin an event
 
-### `host_events`
-  * `GET /api/users/:user_id/host_events` - returns hosted events
 
 Note: host_events does not include a `POST` because when a user creates an event `POST /api/events`, we will also add to host_events the associated user and event id. 
