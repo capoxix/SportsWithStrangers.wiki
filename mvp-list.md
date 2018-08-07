@@ -6,7 +6,7 @@ ExerciseWithStrangers, a TeaWithStrangers clone, is a website whose purpose is t
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in (create events & join events)
-  * Users can create profile
+  * Users can edit profile
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
@@ -14,7 +14,10 @@ ExerciseWithStrangers, a TeaWithStrangers clone, is a website whose purpose is t
 2. **Hosting on Heroku (08/09/2018, 0.5 day)**
 
 3. **Host Event (08/9/2018, 2 days)**
-  * Logged in users can create, update, read and delete hosted events
+  * ``Logged in users can create hosted events``
+  * ``Logged in users can update hosted events``
+  * ``Logged in users can read hosted events``
+  * ``Logged in users can delete hosted events``
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
