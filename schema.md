@@ -24,6 +24,7 @@
 | `id`    | integer | not null, primary key, indexed |
 | `user_id`   | integer      |   not null, foreign key, indexed |
 | `city_id`| integer     |    not null, foreign key, indexed |
+| `category_id`| integer     |    not null, foreign key, indexed |
 | `date_time` | datetime      |    not null |
 | `address`  | string     |   not null |
 | `country`  | string     |   not null|
@@ -34,8 +35,10 @@
 * index on id
 * index on user_id
 * index on city_id
+* index on category_id
 * user_id references users
 * city_id references cities
+* category_id references categories
 
 ## `joined_events`
 
