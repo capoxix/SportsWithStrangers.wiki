@@ -37,9 +37,10 @@
       1: {
         id: 1,
         userId: 1,
+        cityId: 2,
+        categoryId: 1,
         dateTime: 2018-11-11 13:23:44,
         address: "401 Berry St",
-        cityId: 2,
         country: "USA",
         description: "Looking to play basketball. All skills levels welcomed.",
         numOfMembers: 10
@@ -47,9 +48,10 @@
       2: {
         id: 2,
         userId: 2,
+        cityId: 1,
+        categoryId: 1,
         dateTime: 2018-13-11 13:23:44,
         address: "1111 S Figueroa St",
-        cityId: 1,
         country: "USA",
         description: "In search of smart and hardworking players to join my team.",
         numOfMembers: 10
@@ -57,9 +59,10 @@
       3: {
         id: 3,
         userId: 3,
+        cityId: 4,
+        categoryId: 2,
         dateTime: 2018-18-11 13:23:44,
         address: "Church Rd,",
-        cityId: 4,
         country: "United Kingdom",
         description: "Looking for someone who can beat me.",
         numOfMembers: 10
