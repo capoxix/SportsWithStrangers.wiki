@@ -114,8 +114,8 @@
     loading: true/false,
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    signUpForm: ["Name cannot be blank"],
+    session: ["Incorrect username/password combination"],
+    signUp: ["Name cannot be blank"],
     eventForm: ["Description cannot be blank", "Address cannot be blank"]
   },
   session: { currentUserId: 1 }
