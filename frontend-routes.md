@@ -18,12 +18,6 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `UserForm` - users signup form page
 
-* `/users/:userId`
-    * `UserProfileComponent` - users profile page
-
-* `/users/:userId/edit`
-  * `UserForm` - users edit profile form page
-
 * `/users/dashboard` - dashboard page to show user's joined and hosted events
   * `JoinedEventsIndexComponent` - joined events component
     * `EventComponent`
