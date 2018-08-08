@@ -25,7 +25,7 @@
 | `user_id`   | integer      |   not null, foreign key, indexed |
 | `date_time` | datetime      |    not null |
 | `address`  | string     |   not null |
-| `cityId`| integer     |    not null |
+| `city_id`| integer     |    not null |
 | `country`  | string     |   not null|
 | `description`| string      |    not null |
 | `num_of_members`| integer      |    not null |
