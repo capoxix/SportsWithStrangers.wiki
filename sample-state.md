@@ -39,7 +39,7 @@
         userId: 1,
         dateTime: 2018-11-11 13:23:44,
         address: "401 Berry St",
-        city: "San Francisco",
+        cityId: 2,
         country: "USA",
         description: "Looking to play basketball. All skills levels welcomed.",
         numOfMembers: 10
@@ -49,7 +49,7 @@
         userId: 2,
         dateTime: 2018-13-11 13:23:44,
         address: "1111 S Figueroa St",
-        city: "Los Angeles",
+        cityId: 1,
         country: "USA",
         description: "In search of smart and hardworking players to join my team.",
         numOfMembers: 10
@@ -59,7 +59,7 @@
         userId: 3,
         dateTime: 2018-18-11 13:23:44,
         address: "Church Rd,",
-        city: "London",
+        cityId: 4,
         country: "United Kingdom",
         description: "Looking for someone who can beat me.",
         numOfMembers: 10
@@ -87,28 +87,6 @@
         name: "soccer"
       }
     },
-    event_category: {
-      1: {
-        id: 1,
-        categoryId: 1,
-        eventId: 1
-      },
-      2: {
-        id: 2,
-        categoryId: 1,
-        eventId: 2
-      },
-      3: {
-        id: 3,
-        categoryId: 2,
-        eventId: 3
-      },
-      4: {
-        id: 4,
-        categoryId: 2,
-        eventId: 4
-      }
-    }
     cities: {
       1: {
         id: 1,
