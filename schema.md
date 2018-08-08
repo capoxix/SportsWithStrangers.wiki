@@ -34,6 +34,7 @@
 * index on id
 * index on user_id
 * user_id references users
+* city_id references cities
 
 ## `joined_events`
 
