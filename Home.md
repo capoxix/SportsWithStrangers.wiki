@@ -1,5 +1,5 @@
 Welcome to the SportsWithStrangers wiki!
-* [Live Demo](live-demo)
+* [Live Demo](https://exercise-with-strangers.herokuapp.com/#/)
 * [MVP list](mvp-list)
 * [Schema](schema)
 * [Sample State](sample-state)
