@@ -65,7 +65,7 @@
         address: "Church Rd,",
         country: "United Kingdom",
         description: "Looking for someone who can beat me.",
-        numOfMembers: 10
+        numOfMembers: 4
       }
     },
     categories : {
