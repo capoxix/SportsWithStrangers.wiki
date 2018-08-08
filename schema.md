@@ -56,17 +56,6 @@
 | `name`  | string      |   not null|
 * index on id
 
-## `event_category`
-
-| **column name**       | **data type**          | **details** |
-| ------------- |:-------------:| -----:|
-| `id`    | integer | not null, primary key, indexed |
-| `category_id` | integer      |   not null, foreign key |
-| `event_id` | integer      |   not null, foreign key |
-* category_id references categories
-* event_id references events
-
-
 ## `cities`
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
