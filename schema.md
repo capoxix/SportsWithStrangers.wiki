@@ -40,19 +40,6 @@
 * city_id references cities
 * category_id references categories
 
-## `joined_events`
-
-| **column name**       | **data type**          | **details** |
-| ------------- |:-------------:| -----:|
-| `id `   | integer | not null, primary key, indexed |
-| `user_id`   | integer      |   not null, foreign key |
-| `event_id` | integer      |    not null, foreign key |
-| `created_at`| datetime   |    not null|
-| `updated_at` | datetime     |    not null|
-* index on id
-* user_id references users
-* event_id references events
-
 ## `categories`
 
 | **column name**       | **data type**          | **details** |
@@ -66,3 +53,17 @@
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key, indexed |
 | `name`  | string     |   not null|
+
+## `joined_events`
+
+| **column name**       | **data type**          | **details** |
+| ------------- |:-------------:| -----:|
+| `id `   | integer | not null, primary key, indexed |
+| `user_id`   | integer      |   not null, foreign key |
+| `event_id` | integer      |    not null, foreign key |
+| `created_at`| datetime   |    not null|
+| `updated_at` | datetime     |    not null|
+* index on id
+* user_id references users
+* event_id references events
+
