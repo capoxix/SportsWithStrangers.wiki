@@ -32,7 +32,6 @@
 | `num_of_members`| integer      |    not null |
 | `created_at`| datetime   |    not null|
 | `updated_at` | datetime     |    not null|
-* index on id
 * index on user_id
 * index on city_id
 * index on category_id
@@ -46,7 +45,6 @@
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key, indexed |
 | `name`  | string      |   not null|
-* index on id
 
 ## `cities`
 | **column name**       | **data type**          | **details** |
@@ -63,7 +61,6 @@
 | `event_id` | integer      |    not null, foreign key |
 | `created_at`| datetime   |    not null|
 | `updated_at` | datetime     |    not null|
-* index on id
 * user_id references users
 * event_id references events
 
