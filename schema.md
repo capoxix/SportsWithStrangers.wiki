@@ -28,7 +28,7 @@
 | `date_time` | datetime      |    not null |
 | `address`  | string     |   not null |
 | `country`  | string     |   not null|
-| `description`| string      |    not null |
+| `description`| text      |    not null |
 | `num_of_members`| integer      |    not null |
 | `created_at`| datetime   |    not null|
 | `updated_at` | datetime     |    not null|
