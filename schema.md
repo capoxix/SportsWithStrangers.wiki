@@ -57,10 +57,12 @@
 | **column name**       | **data type**          | **details** |
 | ------------- |:-------------:| -----:|
 | `id `   | integer | not null, primary key, indexed |
-| `user_id`   | integer      |   not null, foreign key |
-| `event_id` | integer      |    not null, foreign key |
+| `user_id`   | integer      |   not null, foreign key, indexed |
+| `event_id` | integer      |    not null, foreign key, indexed |
 | `created_at`| datetime   |    not null|
 | `updated_at` | datetime     |    not null|
+* index on user_id
+* index on event_id
 * user_id references users
 * event_id references events
 
