@@ -28,9 +28,8 @@ ExerciseWithStrangers, a TeaWithStrangers clone, is a website whose purpose is t
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-5. **Choose City/Category (08/13/2018, 1 day)**
+5. **Choose City (08/13/2018, 1 day)**
   * Logged in users can view events for chosen city
-  * Logged in users can view events for chosen category
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
